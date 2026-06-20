@@ -1,0 +1,21 @@
+export type Stay = {
+  id: string;
+  title: string;
+  zone: string;
+  city: string;
+  country: string;
+  description: string;
+  guests: number;
+  bedrooms: number;
+  beds: number;
+  baths: number;
+  rating: number;
+  reviews: number;
+  distanceKm: number;
+  nightlyPrice: number;
+  totalNights: number;
+  tags: string[];
+  images: string[];
+  latitude: number;
+  longitude: number;
+};
